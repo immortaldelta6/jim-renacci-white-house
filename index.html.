@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The White House | Jim Renacci Administration</title>
+<style>
+:root {
+  --navy:#101d35;
+  --gold:#c6a45c;
+  --cream:#f7f5ef;
+  --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,serif;color:#202a39;background:var(--cream)}
+header{background:var(--navy);color:white;border-bottom:4px solid var(--gold)}
+.top{padding:22px 6%;display:flex;align-items:center;gap:18px}
+.seal{width:65px;height:65px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:25px}
+.brand small{letter-spacing:3px;color:#d8c28f;font:11px Arial}
+.brand h1{font-size:25px;margin:5px 0}
+nav{background:#172844;padding:0 5%;display:flex;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;padding:17px 13px;font:12px Arial;letter-spacing:1px}
+nav a:hover{background:#263c5e;color:#e2c77f}
+.hero{min-height:420px;background:linear-gradient(90deg,rgba(10,24,45,.94),rgba(10,24,45,.58)),url('https://images.unsplash.com/photo-1569025690938-a00729c9e1f9?auto=format&fit=crop&w=1800&q=85') center/cover;display:flex;align-items:center;color:white;padding:65px 9%}
+.hero-content{max-width:700px}
+.eyebrow{color:#e0c47e;letter-spacing:3px;font:12px Arial}
+.hero h2{font-size:clamp(38px,6vw,66px);margin:20px 0}
+.hero p{font:17px/1.7 Arial;max-width:600px;color:#e1e5eb}
+.gold-button{display:inline-block;background:var(--gold);color:#111d30;padding:14px 22px;text-decoration:none;font:12px Arial;font-weight:bold;letter-spacing:1px;margin-top:15px}
+section{padding:65px 8%;scroll-margin-top:20px}
+.section-heading{text-align:center;margin-bottom:35px}
+.section-heading small{color:#a17e36;letter-spacing:3px;font:11px Arial}
+.section-heading h2{font-size:34px;color:var(--navy);margin:12px 0}
+.section-heading p{font:14px Arial;color:#68717e}
+.president{background:white}
+.president-card{max-width:950px;margin:auto;display:grid;grid-template-columns:1fr 2fr;border:1px solid #e5dfd1}
+.president-mark{background:var(--navy);color:var(--gold);display:grid;place-items:center;font-size:75px;min-height:230px}
+.president-info{padding:35px}
+.president-info h3{font-size:30px;margin:5px 0;color:var(--navy)}
+.president-info p{font:15px/1.7 Arial;color:#586170}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:white;border:1px solid #e5dfd1;padding:23px;border-top:3px solid var(--gold)}
+.card small{font:10px Arial;letter-spacing:1.5px;color:#a17e36}
+.card h3{font-size:20px;color:var(--navy);margin:12px 0 7px}
+.card p{font:13px/1.6 Arial;color:#69717c;margin:0}
+#chief{background:var(--navy);color:white}
+#chief .section-heading h2{color:white}
+#chief .section-heading p{color:#cbd2dd}
+.chief-card{max-width:900px;margin:auto;background:#1b2d4a;border:1px solid var(--gold);padding:35px;display:grid;grid-template-columns:180px 1fr;gap:30px;align-items:center}
+.chief-seal{width:150px;height:150px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:60px;margin:auto}
+.chief-card h3{font-size:30px;margin:0 0 8px;color:#e5c77f}
+.chief-card p{font:14px/1.8 Arial;color:#e0e5ed}
+.chief-card h4{color:#e5c77f;font:12px Arial;letter-spacing:2px}
+.light{background:white}
+.news-card{background:white;padding:25px;border-left:3px solid var(--gold)}
+.news-card h3{color:var(--navy)}
+.news-card p{font:14px/1.7 Arial;color:#68717e}
+footer{background:#0b172b;color:#cbd2dd;padding:40px 8%;text-align:center;border-top:4px solid var(--gold);font:12px/1.8 Arial}
+footer strong{color:var(--gold)}
+@media(max-width:650px){
+ .top{padding:17px 5%}
+ .brand h1{font-size:19px}
+ nav{padding:0 2%}
+ nav a{padding:13px 9px;font-size:10px}
+ .president-card,.chief-card{grid-template-columns:1fr}
+ .president-mark{min-height:130px}
+ .chief-card{text-align:center}
+ section{padding:48px 6%}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="top">
+  <div class="seal">★</div>
+  <div class="brand">
+   <small>THE EXECUTIVE BRANCH OF THE UNITED STATES</small>
+   <h1>The White House</h1>
+   <small>THE JIM RENACCI ADMINISTRATION</small>
+  </div>
+ </div>
+ <nav>
+  <a href="#home">HOME</a>
+  <a href="#president">PRESIDENT</a>
+  <a href="#administration">ADMINISTRATION</a>
+  <a href="#chief">CHIEF OF STAFF</a>
+  <a href="#news">NEWS</a>
+  <a href="#contact">CONTACT</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+ <div class="hero-content">
+  <div class="eyebrow">THE WHITE HOUSE • WASHINGTON, D.C.</div>
+  <h2>The Jim Renacci Administration</h2>
+  <p>Welcome to the official roleplay website of the Executive Office of President Jim Renacci. Explore the administration, its leadership, and its work on behalf of the American people.</p>
+  <a class="gold-button" href="#president">MEET THE PRESIDENT</a>
+ </div>
+</section>
+
+<section class="president" id="president">
+ <div class="section-heading">
+  <small>THE EXECUTIVE OFFICE</small>
+  <h2>President of the United States</h2>
+ </div>
+ <div class="president-card">
+  <div class="president-mark">★</div>
+  <div class="president-info">
+   <small>THE PRESIDENT</small>
+   <h3>Jim Renacci</h3>
+   <p>President of the United States</p>
+   <p>Leading the Executive Branch and serving as the nation's chief executive.</p>
+   <h3 style="font-size:21px;margin-top:25px">Brian Rosenberg</h3>
+   <p>Vice President of the United States</p>
+  </div>
+ </div>
+</section>
+
+<section id="administration">
+ <div class="section-heading">
+  <small>THE PRESIDENT'S TEAM</small>
+  <h2>The Administration</h2>
+  <p>Meet the officials serving in the Renacci Administration.</p>
+ </div>
+ <div class="grid" id="officials">
+  <div class="card"><small>SECRETARY OF STATE</small><h3>Tom Cotton</h3><p>Department of State</p></div>
+  <div class="card"><small>SECRETARY OF THE TREASURY</small><h3>John K. Fetterman</h3><p>Department of the Treasury</p></div>
+  <div class="card"><small>SECRETARY OF DEFENSE</small><h3>Kevin Kiley</h3><p>Department of Defense</p></div>
+  <div class="card"><small>ATTORNEY GENERAL</small><h3>Kamal Harris</h3><p>Department of Justice</p></div>
+  <div class="card"><small>SECRETARY OF HOMELAND SECURITY</small><h3>Ron DeSantis</h3><p>Department of Homeland Security</p></div>
+  <div class="card"><small>SECRETARY OF HEALTH AND HUMAN SERVICES</small><h3>Ron Reagan</h3><p>Department of Health and Human Services</p></div>
+  <div class="card"><small>NASA ADMINISTRATOR</small><h3>Matteo O. Algo</h3><p>National Aeronautics and Space Administration</p></div>
+  <div class="card"><small>CIA DIRECTOR</small><h3>William J. Burns</h3><p>Central Intelligence Agency</p></div>
+  <div class="card"><small>FBI DIRECTOR</small><h3>Whitehouse</h3><p>Federal Bureau of Investigation</p></div>
+  <div class="card"><small>DIRECTOR OF NATIONAL INTELLIGENCE</small><h3>Mike Pence</h3><p>Office of the Director of National Intelligence</p></div>
+  <div class="card"><small>SECRETARY OF THE INTERIOR</small><h3>Jason Harris-Walters</h3><p>Department of the Interior</p></div>
+  <div class="card"><small>SECRETARY OF LABOR</small><h3>Eric Mays</h3><p>Department of Labor</p></div>
+  <div class="card"><small>SECRETARY OF EDUCATION</small><h3>Addison Nixon</h3><p>Department of Education</p></div>
+  <div class="card"><small>SECRETARY OF VETERANS AFFAIRS</small><h3>Adolf Zittler</h3><p>Department of Veterans Affairs</p></div>
+  <div class="card"><small>SECRETARY OF HOUSING AND URBAN DEVELOPMENT</small><h3>Trevor V. Feingold</h3><p>Department of Housing and Urban Development</p></div>
+  <div class="card"><small>SECRETARY OF ENERGY</small><h3>Laura Loomer</h3><p>Department of Energy</p></div>
+  <div class="card"><small>SECRETARY OF TRANSPORTATION</small><h3>Kerry Marisa Washington</h3><p>Department of Transportation</p></div>
+  <div class="card"><small>DEPUTY ATTORNEY GENERAL</small><h3>Barry Bonds</h3><p>Department of Justice</p></div>
+ </div>
+</section>
+
+<section id="chief">
+ <div class="section-heading">
+  <small>EXECUTIVE OFFICE OF THE PRESIDENT</small>
+  <h2>Office of the White House Chief of Staff</h2>
+  <p>Coordinating the operations and priorities of the President's staff.</p>
+ </div>
+ <div class="chief-card">
+  <div class="chief-seal">★</div>
+  <div>
+   <h4>WHITE HOUSE CHIEF OF STAFF</h4>
+   <h3>Pam Bondi</h3>
+   <p>The White House Chief of Staff oversees the operations of the White House staff, coordinates the President's schedule and priorities, and helps ensure the effective operation of the Executive Office.</p>
+   <p>This office serves as a central point of coordination between the President, senior advisers, cabinet officials, and the wider administration.</p>
+   <h4>OFFICE OF THE CHIEF OF STAFF</h4>
+   <p>Official statements, staff announcements, and administrative updates will be published here.</p>
+  </div>
+ </div>
+</section>
+
+<section class="light" id="news">
+ <div class="section-heading">
+  <small>THE WHITE HOUSE</small>
+  <h2>News & Announcements</h2>
+  <p>Updates from the Office of the President and the administration.</p>
+ </div>
+ <div class="grid">
+  <div class="news-card"><small>WHITE HOUSE NEWS</small><h3>Administration Announcements</h3><p>Official announcements from the Renacci Administration will appear here.</p></div>
+  <div class="news-card"><small>PRESS OFFICE</small><h3>Press Briefings</h3><p>Statements and briefings from the White House Press Office will be published here.</p></div>
+  <div class="news-card"><small>EXECUTIVE OFFICE</small><h3>Presidential Actions</h3><p>Presidential actions and executive announcements will be listed here.</p></div>
+ </div>
+</section>
+
+<section id="contact">
+ <div class="section-heading">
+  <small>THE WHITE HOUSE</small>
+  <h2>Contact the Administration</h2>
+  <p>White House communications and public information.</p>
+  <a class="gold-button" href="mailto:contact@example.com">CONTACT THE WHITE HOUSE</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <strong>THE WHITE HOUSE • JIM RENACCI ADMINISTRATION</strong>
+ <p>Washington, D.C.</p>
+ <p>This is a fictional government roleplay website. It is not an official website of the United States Government.</p>
+ <p>© 2017–2026 • Fictional Roleplay Project</p>
+</footer>
+
+</body>
+</html>
